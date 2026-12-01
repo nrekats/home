@@ -31,7 +31,7 @@
             100% { color: black; }
         }
 
-		
+
 .bio-block {
     display: flex;
     gap: 30px;
@@ -82,7 +82,16 @@
             margin-left: 1.2em;
             padding-left: 0;
         }
-            a,
+
+        #publications li {
+            margin-bottom: 0.45em;
+        }
+
+        #publications li:last-child {
+            margin-bottom: 0;
+        }
+
+        a,
         a:link,
         a:visited {
             color: #344f75;
@@ -135,7 +144,7 @@ function toggleSubAccordion(sectionId) {
 }
 
 </script>
-    
+
 </head>
 
 <body>
@@ -187,10 +196,10 @@ function toggleSubAccordion(sectionId) {
 
     </div>
 </div>
-	
+
 <hr />
 <div style="font-size: 13px; max-width: 1200px; margin: auto; text-align: left;">   
-    
+
     <!-- Accordion: Education -->
     <h3 onclick="toggleAccordion('education')" style="cursor: pointer;">Education</h3>
     <div id="education" style="display: none; margin-left: 20px;">
@@ -217,50 +226,48 @@ function toggleSubAccordion(sectionId) {
     <h3 onclick="toggleAccordion('publications')" style="cursor: pointer;">Publications</h3>
     <div id="publications" style="display: none; margin-left: 20px;">
         <ul>
-			
+
 			<li>With Yorgos Pisinas and Theofanis Papageorgiou,
 			A Simple Model of Metabolic Rift: Integrating Capital Accumulation, Value and Biogeochemical Constraints,
-			<em>submitted</em>, 2026,
-			<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7687259" target="_blank" rel="noopener noreferrer">SSRN:7687259</a></li>
+			<em>submitted</em>, 2026
+			[<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7687259" target="_blank" rel="noopener noreferrer">SSRN:7687259</a>]</li>
 
-			<li>With <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a>, Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder, <em>submitted</em>, 2026, <a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a></li>
-				
+			<li>With <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a>, Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder, <em>submitted</em>, 2026 [<a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a>]</li>
+
             <li>With <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a>,
-            Residual minimisation for transport-based optimal control, <em>submitted</em>, 2026, <a href="https://doi.org/10.48550/arXiv.2610.02499" target="_blank">arXiv:2610.02499</a></li>
+            Residual minimisation for transport-based optimal control, <em>submitted</em>, 2026 [<a href="https://doi.org/10.48550/arXiv.2610.02499" target="_blank">arXiv:2610.02499</a>]</li>
 
             <li>With <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/#">Lewin Ernst</a>
             and <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/prof-dr-karsten-urban/">Karsten Urban</a>,
             A posteriori certification for neural network approximations to PDEs,
-            <em>submitted</em>, 2025,
-            <a href="https://doi.org/10.48550/arXiv.2502.20336">arXiv.2502.20336</a></li>
+            <em>submitted</em>, 2025
+            [<a href="https://doi.org/10.48550/arXiv.2502.20336">arXiv.2502.20336</a>]</li>
 
             <li>With <a href="https://profiles.sussex.ac.uk/p318907-charalambos-makridakis/">Charalampos Makridakis</a>,
             <a href="https://researchportal.bath.ac.uk/en/persons/aaron-pim">Aaron Pim</a>,
             and <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a>,
             Deep Uzawa for kinetic transport with Lagrange enforced boundaries,
-            <em>submitted</em>, 2025,
-            <a href="https://doi.org/10.48550/arXiv.2507.19907">arXiv.2507.19907</a></li>
-	
+            <em>submitted</em>, 2025
+            [<a href="https://doi.org/10.48550/arXiv.2507.19907">arXiv.2507.19907</a>]</li>
+
             <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>, 
             An optimal adaptive tensor product wavelet solver of a space-time FOSLS formulation of parabolic evolution problems,
-            <em>Advances in Computational Mathematics</em>, 2019,
-            <a href="https://doi.org/10.1007/s10444-018-9644-2">doi:10.1007/s10444-018-9644-2</a></li>
+            <em>Advances in Computational Mathematics</em>, 2019
+            [<a href="https://doi.org/10.1007/s10444-018-9644-2">doi:10.1007/s10444-018-9644-2</a>]</li>
 
             <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>, 
             An optimal adaptive wavelet method for first-order system least squares,
-            <em>Numerische Mathematik</em>, 140(1),191-237, 2018,
-            <a href="https://doi.org/10.1007/s00211-018-0961-7">doi:10.1007/s00211-018-0961-7</a></li>
+            <em>Numerische Mathematik</em>, 140(1),191-237, 2018
+            [<a href="https://doi.org/10.1007/s00211-018-0961-7">doi:10.1007/s00211-018-0961-7</a>]</li>
 
             <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>, 
             A quadratic finite element wavelet Riesz basis,
-            <em>International Journal of Wavelets</em>, 2018,
-            <a href="https://doi.org/10.1142/S0219691318500339">doi:10.1142/S0219691318500339</a></li>
+            <em>International Journal of Wavelets</em>, 2018
+            [<a href="https://doi.org/10.1142/S0219691318500339">doi:10.1142/S0219691318500339</a>]</li>
 
             <li>Optimal Adaptive Wavelet Methods for solving First Order System Least Squares,
-            Ph.D. Thesis, UvA-Dare,
-            <a href="https://hdl.handle.net/11245.1/70e4d2bc-76ab-414f-840d-0ddaf18fce75">
-                hdl:11245.1/70e4d2bc
-            </a></li>
+            Ph.D. Thesis, UvA-Dare
+            [<a href="https://hdl.handle.net/11245.1/70e4d2bc-76ab-414f-840d-0ddaf18fce75">hdl:11245.1/70e4d2bc</a>]</li>
         </ul>
     </div>
 
@@ -342,7 +349,7 @@ function toggleSubAccordion(sectionId) {
         <ul style="list-style-type: square;">
             <li>Numerical Linear Algebra, Spring Semester 2024-2025</li>
         </ul>
-	
+
         <p><strong>Lecturing at B.Sc. Mathematics, University of Patras:</strong></p>
         <ul style="list-style-type: square;">
             <li>Numerical solution of transcendental equations, Fall Semester 2022-2023</li>
@@ -361,22 +368,22 @@ function toggleSubAccordion(sectionId) {
     </div>
 
     <hr>
-	  
+
     <div class="latest-news">
         <h3>News</h3>
-		<p><strong> [Dec 2026] Invited Talk</strong> at the <a href="https://michelduprez.fr/neuralFEM/index.html" target="_blank">NeuralFEM Workshop 2026</a>, Institut de Recherche Mathématique Avancée (IRMA), University of Strasbourg, France, 14–18 December, 2026.
-		<p><strong> [Oct 2026] Preprint</strong> "Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder", <a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a>, with <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a></p>
-        <p><strong> [Oct 2026] Preprint</strong> "Residual minimisation for transport-based optimal control", <a href="https://arxiv.org/abs/2610.02499v1" target="_blank">arXiv:2610.02499</a>, with <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a></p>
+		<p><strong> [Dec 2026] Invited Talk</strong> at the <a href="https://michelduprez.fr/neuralFEM/index.html" target="_blank">NeuralFEM Workshop 2026</a>, Institut de Recherche Mathématique Avancée (IRMA), University of Strasbourg, France, 14–18 December, 2026.</p>
+		<p><strong> [Oct 2026] Preprint</strong> "Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder" [<a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a>], with <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a></p>
+        <p><strong> [Oct 2026] Preprint</strong> "Residual minimisation for transport-based optimal control" [<a href="https://arxiv.org/abs/2610.02499v1" target="_blank">arXiv:2610.02499</a>], with <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a></p>
         <p><strong> [Jul 2026] Invited Talk</strong> at the Third Congress of Greek Mathematicians (<a href="https://hms.gr/tcgm2026/">TCGM-2026</a>), National and Kapodistrian University of Athens and National Technical University of Athens.</p>
         <p><strong> [Jan 2026] Talk</strong> at the <a href="https://jc.iacm.forth.gr/"> Journal Club on AI </a>, Institute of Applied and Computational Mathematics, FORTH, Greece. </p>
-        <p><strong> [Dec 2025] Invited Talk</strong> at the 19th Panhellenic Conference in Mathematical Analysis, School of Applied Mathematical and Physics Science, NTUA, Athens, Greece.</p>
-        <p><strong> [Jul 2025] Preprint</strong> "Deep Uzawa for kinetic transport with Lagrange enforced boundaries", <a href="https://doi.org/10.48550/arXiv.2507.19907">arXiv.2507.19907</a>, with <a href="https://profiles.sussex.ac.uk/p318907-charalambos-makridakis/">Charalampos Makridakis</a>, <a href="https://researchportal.bath.ac.uk/en/persons/aaron-pim">Aaron Pim</a>, and <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a></p>
-        <p><strong> [Feb 2025] Preprint</strong> "A posteriori certification for neural network approximations to PDEs", <a href="https://doi.org/10.48550/arXiv.2502.20336">arXiv.2502.20336</a>, with <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/#">Lewin Ernst (Ulm)</a> and <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/prof-dr-karsten-urban/">Karsten Urban (Ulm)</a></p>	
+        <p><strong> [Dec 2025] Invited Talk</strong> at the <a href="https://sites.google.com/view/pcma-2025">19th Panhellenic Conference in Mathematical Analysis (in Greek)</a>, School of Applied Mathematical and Physics Science, NTUA, Athens, Greece.</p>
+        <p><strong> [Jul 2025] Preprint</strong> "Deep Uzawa for kinetic transport with Lagrange enforced boundaries" [<a href="https://doi.org/10.48550/arXiv.2507.19907">arXiv.2507.19907</a>], with <a href="https://profiles.sussex.ac.uk/p318907-charalambos-makridakis/">Charalampos Makridakis</a>, <a href="https://researchportal.bath.ac.uk/en/persons/aaron-pim">Aaron Pim</a>, and <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a></p>
+        <p><strong> [Feb 2025] Preprint</strong> "A posteriori certification for neural network approximations to PDEs" [<a href="https://doi.org/10.48550/arXiv.2502.20336">arXiv.2502.20336</a>], with <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/#">Lewin Ernst (Ulm)</a> and <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/prof-dr-karsten-urban/">Karsten Urban (Ulm)</a></p>	
         <p><strong> [Feb 2025] Teaching </strong> "Numerical Linear Algebra" for the spring semester at B.Sc. Mathematics, University of Crete. </p>	
         <p><strong> [Jan 2025] Talk</strong> "Certification of neural network solutions to PDEs" at the <a href="https://www.uu.se/en/department/information-technology/research/computational-science/bit-conference">BIT' 65th Anniversary Conference</a>, Uppsala University, Sweden, January 14-16, 2025.</p>
     </div>    
 </div>
-	  
+
 <hr>
 
 <div style="text-align: center; margin-top: 50px;">
