@@ -125,10 +125,15 @@
 		    margin: 0;
 		}
 		
-		.bio-affiliation a,
+		.bio-affiliation a {
+		    text-decoration: none;
+		}
+		
 		.bio-affiliation a:hover,
 		.bio-affiliation a:focus-visible {
-		    text-decoration: none;
+		    text-decoration: underline;
+		    text-decoration-thickness: 1px;
+		    text-underline-offset: 2px;
 		}
 
 		h3[onclick^="toggleAccordion("] {
