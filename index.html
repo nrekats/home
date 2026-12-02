@@ -91,19 +91,21 @@
  	   	margin-bottom: 0;
 		}
 
-        a,
-        a:link,
-        a:visited {
-            color: #344f75;
-            text-decoration: underline;
-            text-decoration-thickness: 1px;
-            text-underline-offset: 2px;
-        }
-
-        a:hover,
-        a:focus-visible {
-            color: #172f50;
-        }
+		a,
+		a:link,
+		a:visited {
+		    color: #344f75;
+		    text-decoration: underline dotted;
+		    text-decoration-color: #999999;
+		    text-decoration-thickness: 1px;
+		    text-underline-offset: 3px;
+		}
+		
+		a:hover,
+		a:focus-visible {
+		    color: #172f50;
+		    text-decoration-color: currentColor;
+		}
 
 		.bio-block {
    		 align-items: stretch;
@@ -129,16 +131,16 @@
 		    text-decoration: none;
 		}
 		
+		.bio-affiliation a {
+		    text-decoration: none;
+		}
+		
 		.bio-affiliation a:hover,
 		.bio-affiliation a:focus-visible {
-		    text-decoration: underline;
+		    text-decoration: underline dotted;
 		    text-decoration-thickness: 1px;
-		    text-underline-offset: 2px;
+		    text-underline-offset: 3px;
 		}
-
-		h3[onclick^="toggleAccordion("] {
-            font-size: 18px;
-        }
 
     </style>
 
