@@ -104,6 +104,31 @@
         a:focus-visible {
             color: #172f50;
         }
+
+		.bio-block {
+	    align-items: stretch;
+		}
+		
+		.bio-text {
+		    display: flex;
+		    flex-direction: column;
+		    justify-content: space-between;
+		    gap: 8px;
+		}
+		
+		.bio-email {
+		    margin: 0;
+		}
+		
+		.academic-links {
+		    margin: 0;
+		}
+		
+		.bio-affiliation a,
+		.bio-affiliation a:hover,
+		.bio-affiliation a:focus-visible {
+		    text-decoration: none;
+		}
     </style>
 
     <script>
@@ -149,15 +174,6 @@ function toggleSubAccordion(sectionId) {
 
 <body>
 
-<div style="text-align: center; margin-top: 30px;">
-    <h2 style="font-size: 24px; font-weight: normal; margin-bottom: 8px;">
-        Nikolaos Rekatsinas
-    </h2>
-    <h3 class="fancy" style="font-size: 17px; margin-top: 0;">
-        Postdoctoral Researcher
-    </h3>
-    <hr />
-</div>
 
 <div class="bio-block">
 
@@ -170,15 +186,21 @@ function toggleSubAccordion(sectionId) {
 
     <div class="bio-text">
 
-        <div class="bio-email">
-            Email:<strong>n [dot] rekatsinas</strong> [at] outlook.com, [at] iacm.forth.gr
+        <div>
+            <strong>Nikolaos Rekatsinas</strong><br>
+            <em>Postdoctoral Researcher</em>
         </div>
 
-        Institute of Applied and Computational Mathematics,<br>
-        Foundation for Research and Technology<br>
-        Nikolaou Plastira 100, Vassilika Vouton,<br>
-        GR 700 13 Heraklion, Crete, Greece<br>
-        Tel: +30 2810 391989
+        <div class="bio-affiliation">
+            <a href="https://www.iacm.forth.gr/">
+                Institute of Applied and Computational Mathematics</a>,<br>
+            <a href="https://www.forth.gr/en/home/">
+                Foundation for Research and Technology</a>
+        </div>
+
+        <div class="bio-email">
+            Email: <strong>n [dot] rekatsinas</strong> [at] outlook.com, [at] iacm.forth.gr
+        </div>
 
         <div class="academic-links">
             <a href="https://orcid.org/0000-0002-7283-3306"
