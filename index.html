@@ -2,80 +2,205 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Nikolaos Rekatsinas | Homepage</title>
+    <title>Nikolaos Rekatsinas</title>
     <meta name="description" content="Homepage of Nikolaos Rekatsinas, Postdoctoral Researcher">
     <meta name="keywords" content="numerical methods, PDEs, adaptive methods, computational mathematics">
     <meta name="author" content="Nikolaos Rekatsinas">
 
-    <link rel="stylesheet" href="css/screen.css" type="text/css" media="screen, projection">
-    <link rel="stylesheet" href="css/print.css" type="text/css" media="print">
-    <!--[if lt IE 8]><link rel="stylesheet" href="css/ie.css" type="text/css" media="screen, projection"><![endif]-->
-
     <style>
-        .latest-news {
-            padding: 20px;
-            margin: 20px 0;
+
+        :root {
+            --profile-width: 800px;
+            --content-width: 1200px;
+            --link: #344f75;
         }
 
-        .latest-news h3 {
-            color: black;
-            text-align: left;
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font: 13px/1.5 "Lucida Grande", "Helvetica Neue", "DejaVu Sans", Arial, sans-serif;
+            color: #222;
+            background: #fff;
+        }
+
+        a,
+        a:visited {
+            color: var(--link);
+            text-decoration: underline dotted #999;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1px;
+        }
+
+        a:hover,
+        a:focus-visible {
+            color: #172f50;
+            text-decoration-color: currentColor;
+        }
+
+        h3, h4 {
+            font-weight: normal;
+            color: #111;
+            line-height: 1.15;
+        }
+
+        h3 {
             font-size: 18px;
-            animation: flashing 1s infinite;
+            margin: 0 0 1em;
         }
 
-        @keyframes flashing {
-            0%   { color: black; }
-            50%  { color: red; }
-            100% { color: black; }
+        h4 {
+            font-size: 16px;
+            margin: 0 0 1.25em;
         }
 
+        p {
+            margin: 0 0 1.5em;
+        }
 
-.bio-block {
-    display: flex;
-    gap: 30px;
-    align-items: flex-start;
-    max-width: 1200px;
-    margin: auto;
-    padding: 20px 0;
-}
+        ul {
+            margin: 0 1.5em 1.5em 0;
+            padding-left: 1.5em;
+        }
 
-.bio-block > p {
-    margin: 0;
-}
+        hr {
+            height: 1px;
+            border: 0;
+            background: #ddd;
+            margin: 0;
+            width: 100%;
+        }
 
-.bio-block > p img {
-    display: block;
-}
+        .top-space {
+            height: 50px;
+        }
 
-.bio-text {
-    display: block;
-}
-.bio-email {
-    margin-bottom: 30px;
-}
+        /* Personal information */
 
-.academic-links {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 10px;
-    margin-bottom: 0;
-}
+        .bio-block {
+            width: min(var(--profile-width), calc(100% - 48px));
+            margin: auto;
+            display: flex;
+            gap: 36px;
+            align-items: stretch;
+            padding: 24px 0;
+        }
 
-.academic-links img {
-    width: 20px;
-    height: 20px;
-    display: block;
-    transition: opacity 0.2s;
-}
+        .bio-block > p {
+            margin: 0;
+            flex: 0 0 290px;
+        }
 
-.academic-links img:hover {
-    opacity: 0.65;
-}
-        #publications h4 {
-            margin-left: 0;
+        .bio-block > p img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .bio-text {
+            font-size: 15px;
+            line-height: 1.45;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 8px;
+            min-width: 0;
+            flex: 1;
+        }
+
+        .bio-name {
+            font-size: 17px;
+            line-height: 1.45;
+        }
+
+        .bio-affiliation a {
+            text-decoration: none;
+        }
+
+        .bio-affiliation a:hover,
+        .bio-affiliation a:focus-visible {
+            text-decoration: underline dotted;
+            text-underline-offset: 3px;
+        }
+
+        .academic-links {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .academic-links img {
+            width: 23px;
+            height: 23px;
+            display: block;
+            transition: opacity 0.2s;
+        }
+
+        .academic-links img:hover {
+            opacity: 0.65;
+        }
+
+        /* Horizontal navigation */
+
+        .section-menu {
+            width: min(var(--profile-width), calc(100% - 48px));
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 24px 0 25px;
+        }
+
+        .section-toggle {
+            appearance: none;
+            border: 0;
+            background: none;
+            color: #111;
+            font-family: inherit;
+            font-size: 19px;
+            line-height: 1.2;
+            font-weight: 400;
+            padding: 0;
+            cursor: pointer;
+            white-space: nowrap;
+            text-decoration: none;
+        }
+
+        .section-toggle:hover,
+        .section-toggle[aria-expanded="true"] {
+            color: var(--link);
+            text-decoration: none;
+        }
+
+        .section-toggle:focus-visible {
+            outline: 1px dotted var(--link);
+            outline-offset: 5px;
+        }
+
+        /* Main content */
+
+        .main {
+            width: min(var(--content-width), calc(100% - 48px));
+            margin: auto;
+            text-align: left;
+        }
+
+        .accordion-panel {
+            padding: 2px 0 10px;
+            margin-left: 20px;
+        }
+
+        .accordion-panel[hidden] {
+            display: none !important;
         }
 
         #publications ul {
@@ -84,134 +209,147 @@
         }
 
         #publications li {
-   		 margin-bottom: 0.30em;
-		}
+            margin-bottom: 0.35em;
+        }
 
-		#publications li:last-child {
- 	   	margin-bottom: 0;
-		}
+        #education li {
+            margin-bottom: 0.45em;
+        }
 
-		a,
-		a:link,
-		a:visited {
-		    color: #344f75;
-		    text-decoration: underline dotted;
-		    text-decoration-color: #999999;
-		    text-decoration-thickness: 1px;
-		    text-underline-offset: 3px;
-		}
-		
-		a:hover,
-		a:focus-visible {
-		    color: #172f50;
-		    text-decoration-color: currentColor;
-		}
+        #teaching li {
+            margin-bottom: 0.25em;
+        }
 
-		.bio-block {
-   		 align-items: stretch;
-    	padding: 20px 0;
-		}
-		
-		.bio-text {
-		    display: flex;
-		    flex-direction: column;
-		    justify-content: space-between;
-		    gap: 8px;
-		}
-		
-		.bio-email {
-		    margin: 0;
-		}
-		
-		.academic-links {
-		    margin: 0;
-		}
-		
-		.bio-affiliation a {
-		    text-decoration: none;
-		}
-		
-		.bio-affiliation a {
-		    text-decoration: none;
-		}
-		
-		.bio-affiliation a:hover,
-		.bio-affiliation a:focus-visible {
-		    text-decoration: underline dotted;
-		    text-decoration-thickness: 1px;
-		    text-underline-offset: 3px;
-		}
+        #publications li:last-child,
+        #education li:last-child,
+        #teaching li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* News */
+
+        .latest-news {
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .latest-news h3 {
+            font-size: 18px;
+            color: black;
+            animation: flashing 1s infinite;
+        }
+
+        @keyframes flashing {
+            0%, 100% { color: black; }
+            50% { color: red; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .latest-news h3 {
+                animation: none;
+            }
+        }
+
+        footer {
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        /* Responsive layout */
+
+        @media (max-width: 850px) {
+
+            .bio-block {
+                gap: 25px;
+            }
+
+            .bio-block > p {
+                flex-basis: 34%;
+            }
+
+            .bio-text {
+                font-size: 14px;
+            }
+
+            .section-menu {
+                gap: 14px;
+                flex-wrap: wrap;
+                justify-content: space-between;
+            }
+
+            .section-toggle {
+                font-size: 17px;
+            }
+        }
+
+        @media (max-width: 550px) {
+
+            .top-space {
+                height: 30px;
+            }
+
+            .bio-block {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .bio-block > p {
+                width: 230px;
+            }
+
+            .bio-text {
+                gap: 14px;
+            }
+
+            .section-menu {
+                justify-content: flex-start;
+                gap: 18px 22px;
+            }
+
+            .section-toggle {
+                font-size: 16px;
+            }
+
+            .main {
+                width: calc(100% - 32px);
+            }
+
+            .latest-news {
+                padding: 10px 0;
+            }
+
+            .accordion-panel {
+                margin-left: 8px;
+            }
+        }
 
     </style>
-
-    <script>
-function toggleAccordion(sectionId) {
-    const sections = ["education", "research", "publications", "projects", "teaching"];
-
-    for (let id of sections) {
-        if (id !== sectionId) {
-            document.getElementById(id).style.display = "none";
-        }
-    }
-
-    const el = document.getElementById(sectionId);
-
-    el.style.display =
-        (el.style.display === "none" || el.style.display === "")
-        ? "block"
-        : "none";
-}
-
-
-/* subsection accordion */
-function toggleSubAccordion(sectionId) {
-    const subsections = ["turing", "adaptsol"];
-
-    for (let id of subsections) {
-        if (id !== sectionId) {
-            document.getElementById(id).style.display = "none";
-        }
-    }
-
-    const el = document.getElementById(sectionId);
-
-    el.style.display =
-        (el.style.display === "none" || el.style.display === "")
-        ? "block"
-        : "none";
-}
-
-</script>
 
 </head>
 
 <body>
 
-<div style="padding-top: 90px;">
-    <hr style="margin: 0;" />
-</div>
-	
+<div class="top-space"></div>
+
+<hr>
+
 <div class="bio-block">
 
     <p>
         <img src="img/mugshot1.png"
-             width="235"
-             height="177.2"
-             alt="Nikolaos Rekatsinas' Photo" />
+             alt="Nikolaos Rekatsinas' Photo">
     </p>
 
     <div class="bio-text">
 
-        <div style="font-size: 1.08em;">
+        <div class="bio-name">
             <strong>Nikolaos Rekatsinas</strong><br>
             <em>Postdoctoral Researcher</em>
         </div>
 
         <div class="bio-affiliation">
-            <a href="https://www.iacm.forth.gr/">
-                Institute of Applied & Computational Mathematics</a>,<br>
-            <a href="https://www.forth.gr/en/home/">
-                Foundation for Research and Technology - Hellas</a>
+            <a href="https://www.iacm.forth.gr/">Institute of Applied &amp; Computational Mathematics</a>,<br>
+            <a href="https://www.forth.gr/en/home/">Foundation for Research and Technology – Hellas</a>
         </div>
 
         <div class="bio-email">
@@ -219,6 +357,7 @@ function toggleSubAccordion(sectionId) {
         </div>
 
         <div class="academic-links">
+
             <a href="https://orcid.org/0000-0002-7283-3306"
                target="_blank"
                rel="noopener noreferrer"
@@ -234,49 +373,109 @@ function toggleSubAccordion(sectionId) {
                 <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/googlescholar.svg"
                      alt="Google Scholar">
             </a>
+
         </div>
 
     </div>
+
 </div>
 
-<hr />
-<div style="font-size: 13px; max-width: 1200px; margin: auto; text-align: left;">   
+<hr>
+
+<!-- Horizontal navigation -->
+
+<nav class="section-menu" aria-label="Academic sections">
+
+    <button type="button"
+            class="section-toggle"
+            id="tab-education"
+            aria-controls="education"
+            aria-expanded="false"
+            onclick="toggleAccordion('education')">Education</button>
+
+    <button type="button"
+            class="section-toggle"
+            id="tab-research"
+            aria-controls="research"
+            aria-expanded="false"
+            onclick="toggleAccordion('research')">Research Interests</button>
+
+    <button type="button"
+            class="section-toggle"
+            id="tab-publications"
+            aria-controls="publications"
+            aria-expanded="false"
+            onclick="toggleAccordion('publications')">Publications</button>
+
+    <button type="button"
+            class="section-toggle"
+            id="tab-projects"
+            aria-controls="projects"
+            aria-expanded="false"
+            onclick="toggleAccordion('projects')">Projects</button>
+
+    <button type="button"
+            class="section-toggle"
+            id="tab-teaching"
+            aria-controls="teaching"
+            aria-expanded="false"
+            onclick="toggleAccordion('teaching')">Teaching</button>
+
+</nav>
+
+<main class="main">
 
     <!-- Accordion: Education -->
-    <h3 onclick="toggleAccordion('education')" style="cursor: pointer;">Education</h3>
-    <div id="education" style="display: none; margin-left: 20px;">
+
+    <div id="education"
+         class="accordion-panel"
+         aria-labelledby="tab-education"
+         hidden>
+
         <ul>
             <li>Ph.D., University of Amsterdam, 2018<br />
                 <em>Thesis: Optimal Adaptive Wavelet Methods for solving First Order System Least Squares</em><br />
                 Advisor: <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Prof. Rob Stevenson</a></li>
+
             <li>M.Sc., Applied Mathematical Sciences <em>with distinction</em>, Heriot-Watt University, 2013</li>
+
             <li>B.Sc., Mathematics, University of the Aegean, Samos, 2012</li>
         </ul>
+
     </div>
 
     <!-- Accordion: Research Interests -->
-    <h3 onclick="toggleAccordion('research')" style="cursor: pointer;">Research Interests</h3>
-    <div id="research" style="display: none; margin-left: 20px;">
+
+    <div id="research"
+         class="accordion-panel"
+         aria-labelledby="tab-research"
+         hidden>
+
         <ul>
             <li>Numerical methods for PDEs</li>
             <li>Adaptive approximation</li>
             <li>Multiscale methods</li>
         </ul>
+
     </div>
 
     <!-- Accordion: Publications -->
-    <h3 onclick="toggleAccordion('publications')" style="cursor: pointer;">Publications</h3>
-    <div id="publications" style="display: none; margin-left: 20px;">
+
+    <div id="publications"
+         class="accordion-panel"
+         aria-labelledby="tab-publications"
+         hidden>
+
         <ul>
 
-			<li>With Yorgos Pisinas and Theofanis Papageorgiou,
-			A Simple Model of Metabolic Rift: Integrating Capital Accumulation, Value and Biogeochemical Constraints,
-			<em>submitted</em>, 2026
-			[<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7687259" target="_blank" rel="noopener noreferrer">SSRN:7687259</a>]</li>
+            <li>With Yorgos Pisinas and Theofanis Papageorgiou,
+            A Simple Model of Metabolic Rift: Integrating Capital Accumulation, Value and Biogeochemical Constraints,
+            <em>submitted</em>, 2026
+            [<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7687259" target="_blank" rel="noopener noreferrer">SSRN:7687259</a>]</li>
 
-			<li>With <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a>, Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder, <em>submitted</em>, 2026 [<a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a>]</li>
+            <li>With <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a>, Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder, <em>submitted</em>, 2026 [<a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a>]</li>
 
-            <li>With <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a>,
+            <li>With <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/" target="_blank" rel="noopener noreferrer">Tristan Pryer</a>,
             Residual minimisation for transport-based optimal control, <em>submitted</em>, 2026 [<a href="https://doi.org/10.48550/arXiv.2610.02499" target="_blank">arXiv:2610.02499</a>]</li>
 
             <li>With <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/#">Lewin Ernst</a>
@@ -287,22 +486,22 @@ function toggleSubAccordion(sectionId) {
 
             <li>With <a href="https://profiles.sussex.ac.uk/p318907-charalambos-makridakis/">Charalampos Makridakis</a>,
             <a href="https://researchportal.bath.ac.uk/en/persons/aaron-pim">Aaron Pim</a>,
-            and <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a>,
+            and <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/" target="_blank" rel="noopener noreferrer">Tristan Pryer</a>,
             Deep Uzawa for kinetic transport with Lagrange enforced boundaries,
             <em>submitted</em>, 2025
             [<a href="https://doi.org/10.48550/arXiv.2507.19907">arXiv.2507.19907</a>]</li>
 
-            <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>, 
+            <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>,
             An optimal adaptive tensor product wavelet solver of a space-time FOSLS formulation of parabolic evolution problems,
             <em>Advances in Computational Mathematics</em>, 2019
             [<a href="https://doi.org/10.1007/s10444-018-9644-2">doi:10.1007/s10444-018-9644-2</a>]</li>
 
-            <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>, 
+            <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>,
             An optimal adaptive wavelet method for first-order system least squares,
             <em>Numerische Mathematik</em>, 140(1),191-237, 2018
             [<a href="https://doi.org/10.1007/s00211-018-0961-7">doi:10.1007/s00211-018-0961-7</a>]</li>
 
-            <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>, 
+            <li>With <a href="https://staff.fnwi.uva.nl/r.p.stevenson/">Rob Stevenson</a>,
             A quadratic finite element wavelet Riesz basis,
             <em>International Journal of Wavelets</em>, 2018
             [<a href="https://doi.org/10.1142/S0219691318500339">doi:10.1142/S0219691318500339</a>]</li>
@@ -310,20 +509,26 @@ function toggleSubAccordion(sectionId) {
             <li>Optimal Adaptive Wavelet Methods for solving First Order System Least Squares,
             Ph.D. Thesis, UvA-Dare
             [<a href="https://hdl.handle.net/11245.1/70e4d2bc-76ab-414f-840d-0ddaf18fce75">hdl:11245.1/70e4d2bc</a>]</li>
+
         </ul>
+
     </div>
 
     <!-- Accordion: Projects -->
-    <h3 onclick="toggleAccordion('projects')" style="cursor: pointer;">Projects</h3>
 
-    <div id="projects" style="display: none;">
+    <div id="projects"
+         class="accordion-panel"
+         aria-labelledby="tab-projects"
+         hidden>
 
         <div style="margin-left: 20px;">
 
             <!-- TURING project -->
+
             <h4 onclick="toggleSubAccordion('turing')" style="cursor: pointer;">TURING-EU</h4>
 
             <div id="turing" style="display: none;">
+
                 <p>
                     <strong>Postdoctoral Researcher</strong> at the
                     <a href="https://www.iacm.forth.gr/">Institute of Applied &amp; Computational Mathematics</a>,
@@ -345,11 +550,15 @@ function toggleSubAccordion(sectionId) {
                          alt="Horizon Europe TURING project">
                     </a>
                 </p>
+
             </div>
+
+            <!-- ADAPTSOL project -->
 
             <h4 onclick="toggleSubAccordion('adaptsol')" style="cursor: pointer;">ADAPTSOL-HFRI</h4>
 
             <div id="adaptsol" style="display: none;">
+
                 <p>
                     <strong>Principal Investigator</strong> of the
                     <strong>Adaptive methods for solving PDEs (ADAPTSOL)</strong>
@@ -361,9 +570,9 @@ function toggleSubAccordion(sectionId) {
                     <a href="https://www.forth.gr/en/home/">FORTH</a> (Project No. 1247; 2021-2025)
 
                     <br><br>
-                    The ADAPTSOL project developed and analysed numerical methods for partial differential equations, 
-                    drawing on adaptive approximation and variational approaches. 
-                    Particular emphasis was placed on a posteriori error estimation and multiscale wavelet techniques, 
+                    The ADAPTSOL project developed and analysed numerical methods for partial differential equations,
+                    drawing on adaptive approximation and variational approaches.
+                    Particular emphasis was placed on a posteriori error estimation and multiscale wavelet techniques,
                     and on the analysis of residual-based and constrained variational formulations for transport and kinetic
                     problems, with applications to neural-network approximation.
                 </p>
@@ -381,18 +590,28 @@ function toggleSubAccordion(sectionId) {
                          style="width: 200px; max-width: 90%; height: auto;"
                          alt="HFRI funding">
                 </p>
+
             </div>
+
         </div>
+
     </div>
 
-    <h3 onclick="toggleAccordion('teaching')" style="cursor: pointer;">Teaching</h3>
-    <div id="teaching" style="display: none; font-size: 13px; margin-left: 20px;">
+    <!-- Accordion: Teaching -->
+
+    <div id="teaching"
+         class="accordion-panel"
+         aria-labelledby="tab-teaching"
+         hidden>
+
         <p><strong>Lecturing at B.Sc. Mathematics, University of Crete:</strong></p>
+
         <ul style="list-style-type: square;">
             <li>Numerical Linear Algebra, Spring Semester 2024-2025</li>
         </ul>
 
         <p><strong>Lecturing at B.Sc. Mathematics, University of Patras:</strong></p>
+
         <ul style="list-style-type: square;">
             <li>Numerical solution of transcendental equations, Fall Semester 2022-2023</li>
             <li>Numerical solution of ODEs, Spring Semester 2022-2023</li>
@@ -402,35 +621,92 @@ function toggleSubAccordion(sectionId) {
         </ul>
 
         <p><strong>Tutoring at University of Amsterdam:</strong></p>
+
         <ul style="list-style-type: square;">
             <li>Numerical Algorithms, M.Sc. Computational Sciences, Fall Semester 2016-2017</li>
             <li>Numerical Analysis, B.Sc. Mathematics, Spring Semester 2015-2016, Spring Semester 2014-2015, Fall Semester 2013-2014</li>
             <li>Differential Equations, B.Sc. Mathematics, Fall Semester 2015-2016, Fall Semester 2014-2015, Spring Semester 2013-2014, Spring Semester 2012-2013</li>
         </ul>
+
     </div>
 
     <hr>
 
+    <!-- News -->
+
     <div class="latest-news">
+
         <h3>News</h3>
-		<p><strong> [Dec 2026] Invited Talk</strong> at the <a href="https://michelduprez.fr/neuralFEM/index.html" target="_blank">NeuralFEM Workshop 2026</a>, Institut de Recherche Mathématique Avancée (IRMA), University of Strasbourg, France, 14–18 December, 2026.</p>
-		<p><strong> [Oct 2026] Preprint</strong> "Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder" [<a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a>], with <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a></p>
-        <p><strong> [Oct 2026] Preprint</strong> "Residual minimisation for transport-based optimal control" [<a href="https://arxiv.org/abs/2610.02499v1" target="_blank">arXiv:2610.02499</a>], with <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a></p>
+
+        <p><strong> [Dec 2026] Invited Talk</strong> at the <a href="https://michelduprez.fr/neuralFEM/index.html" target="_blank">NeuralFEM Workshop 2026</a>, Institut de Recherche Mathématique Avancée (IRMA), University of Strasbourg, France, 14–18 December, 2026.</p>
+
+        <p><strong> [Oct 2026] Preprint</strong> "Anneal-MaxCal: kinetic ensembles from a Markov model learned along a solute-tempering ladder" [<a href="https://doi.org/10.64898/2026.10.05.756723" target="_blank">bioRxiv 2026.10.05.756723</a>], with <a href="https://sites.google.com/view/zfaidonbrotzakis/home?authuser=0">Z. Faidon Brotzakis</a></p>
+
+        <p><strong> [Oct 2026] Preprint</strong> "Residual minimisation for transport-based optimal control" [<a href="https://arxiv.org/abs/2610.02499v1" target="_blank">arXiv:2610.02499</a>], with <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/" target="_blank" rel="noopener noreferrer">Tristan Pryer</a></p>
+
         <p><strong> [Jul 2026] Invited Talk</strong> at the Third Congress of Greek Mathematicians (<a href="https://hms.gr/tcgm2026/">TCGM-2026</a>), National and Kapodistrian University of Athens and National Technical University of Athens.</p>
+
         <p><strong> [Jan 2026] Talk</strong> at the <a href="https://jc.iacm.forth.gr/"> Journal Club on AI </a>, Institute of Applied and Computational Mathematics, FORTH, Greece. </p>
+
         <p><strong> [Dec 2025] Invited Talk</strong> at the <a href="https://sites.google.com/view/pcma-2025">19th Panhellenic Conference in Mathematical Analysis (in Greek)</a>, School of Applied Mathematical and Physics Science, NTUA, Athens, Greece.</p>
-        <p><strong> [Jul 2025] Preprint</strong> "Deep Uzawa for kinetic transport with Lagrange enforced boundaries" [<a href="https://doi.org/10.48550/arXiv.2507.19907">arXiv.2507.19907</a>], with <a href="https://profiles.sussex.ac.uk/p318907-charalambos-makridakis/">Charalampos Makridakis</a>, <a href="https://researchportal.bath.ac.uk/en/persons/aaron-pim">Aaron Pim</a>, and <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/"    target="_blank"    rel="noopener noreferrer">Tristan Pryer</a></p>
-        <p><strong> [Feb 2025] Preprint</strong> "A posteriori certification for neural network approximations to PDEs" [<a href="https://doi.org/10.48550/arXiv.2502.20336">arXiv.2502.20336</a>], with <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/#">Lewin Ernst (Ulm)</a> and <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/prof-dr-karsten-urban/">Karsten Urban (Ulm)</a></p>	
-        <p><strong> [Feb 2025] Teaching </strong> "Numerical Linear Algebra" for the spring semester at B.Sc. Mathematics, University of Crete. </p>	
+
+        <p><strong> [Jul 2025] Preprint</strong> "Deep Uzawa for kinetic transport with Lagrange enforced boundaries" [<a href="https://doi.org/10.48550/arXiv.2507.19907">arXiv.2507.19907</a>], with <a href="https://profiles.sussex.ac.uk/p318907-charalambos-makridakis/">Charalampos Makridakis</a>, <a href="https://researchportal.bath.ac.uk/en/persons/aaron-pim">Aaron Pim</a>, and <a href="https://researchportal.bath.ac.uk/en/persons/tristan-pryer/" target="_blank" rel="noopener noreferrer">Tristan Pryer</a></p>
+
+        <p><strong> [Feb 2025] Preprint</strong> "A posteriori certification for neural network approximations to PDEs" [<a href="https://doi.org/10.48550/arXiv.2502.20336">arXiv.2502.20336</a>], with <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/#">Lewin Ernst (Ulm)</a> and <a href="https://www.uni-ulm.de/mawi/institut-fuer-numerische-mathematik/institut/mitarbeiter/prof-dr-karsten-urban/">Karsten Urban (Ulm)</a></p>
+
+        <p><strong> [Feb 2025] Teaching </strong> "Numerical Linear Algebra" for the spring semester at B.Sc. Mathematics, University of Crete. </p>
+
         <p><strong> [Jan 2025] Talk</strong> "Certification of neural network solutions to PDEs" at the <a href="https://www.uu.se/en/department/information-technology/research/computational-science/bit-conference">BIT' 65th Anniversary Conference</a>, Uppsala University, Sweden, January 14-16, 2025.</p>
-    </div>    
-</div>
+
+    </div>
+
+</main>
 
 <hr>
 
-<div style="text-align: center; margin-top: 50px;">
-    <p>&copy; 2026 Nikolaos Rekatsinas</p>
-</div>
+<footer>
+    &copy; 2026 Nikolaos Rekatsinas
+</footer>
+
+<script>
+
+    const sections = [
+        "education",
+        "research",
+        "publications",
+        "projects",
+        "teaching"
+    ];
+
+    function toggleAccordion(sectionId) {
+
+        const wasOpen = !document.getElementById(sectionId).hidden;
+
+        sections.forEach(id => {
+
+            const active = id === sectionId && !wasOpen;
+
+            document.getElementById(id).hidden = !active;
+
+            document.getElementById("tab-" + id)
+                .setAttribute("aria-expanded", String(active));
+
+        });
+    }
+
+    function toggleSubAccordion(sectionId) {
+
+        const target = document.getElementById(sectionId);
+        const open = target.style.display === "block";
+
+        ["turing", "adaptsol"].forEach(id => {
+            document.getElementById(id).style.display = "none";
+        });
+
+        target.style.display = open ? "none" : "block";
+    }
+
+</script>
 
 </body>
 </html>
